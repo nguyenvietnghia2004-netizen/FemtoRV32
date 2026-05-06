@@ -1,0 +1,52 @@
+[
+ {
+  "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "E:/FPGA UART hello/test/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+    "InstLine" : 18,
+    "InstName" : "cpu",
+    "ModuleFile" : "E:/FPGA UART hello/test/src/femtorv32_quark.v",
+    "ModuleLine" : 38,
+    "ModuleName" : "FemtoRV32"
+   },
+   {
+    "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+    "InstLine" : 32,
+    "InstName" : "decoder",
+    "ModuleFile" : "E:/FPGA UART hello/test/src/device_select.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "device_select"
+   },
+   {
+    "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+    "InstLine" : 47,
+    "InstName" : "ram_rom",
+    "ModuleFile" : "E:/FPGA UART hello/test/src/Memory.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "Memory"
+   },
+   {
+    "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+    "InstLine" : 56,
+    "InstName" : "module_uart",
+    "ModuleFile" : "E:/FPGA UART hello/test/src/uart.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "uart_tx"
+   },
+   {
+    "InstFile" : "E:/FPGA UART hello/test/src/top.v",
+    "InstLine" : 65,
+    "InstName" : "module_dht",
+    "ModuleFile" : "E:/FPGA UART hello/test/src/dht11_controller.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "dht11_controller"
+   }
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\Memory.v'
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\device_select.v'
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\dht11_controller.v'
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\femtorv32_quark.v'
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\top.v'
+Analyzing Verilog file 'E:\FPGA UART hello\test\src\uart.v'
+Compiling module 'top'("E:\FPGA UART hello\test\src\top.v":1)
+Compiling module 'FemtoRV32'("E:\FPGA UART hello\test\src\femtorv32_quark.v":38)
+Extracting RAM for identifier 'registerFile'("E:\FPGA UART hello\test\src\femtorv32_quark.v":107)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("E:\FPGA UART hello\test\src\femtorv32_quark.v":185)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("E:\FPGA UART hello\test\src\femtorv32_quark.v":356)
+Compiling module 'device_select'("E:\FPGA UART hello\test\src\device_select.v":1)
+Compiling module 'Memory'("E:\FPGA UART hello\test\src\Memory.v":1)
+Extracting RAM for identifier 'MEM'("E:\FPGA UART hello\test\src\Memory.v":8)
+Compiling module 'uart_tx'("E:\FPGA UART hello\test\src\uart.v":1)
+Compiling module 'dht11_controller'("E:\FPGA UART hello\test\src\dht11_controller.v":1)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("E:\FPGA UART hello\test\src\dht11_controller.v":37)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("E:\FPGA UART hello\test\src\dht11_controller.v":124)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("E:\FPGA UART hello\test\src\dht11_controller.v":129)
+NOTE  (EX0101) : Current top module is "top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "E:\FPGA UART hello\test\impl\gwsynthesis\test.vg" completed
+[100%] Generate report file "E:\FPGA UART hello\test\impl\gwsynthesis\test_syn.rpt.html" completed
+GowinSynthesis finish

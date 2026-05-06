@@ -1,0 +1,37 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "E:/FPGA UART hello/test/src/Memory.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/FPGA UART hello/test/src/device_select.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/FPGA UART hello/test/src/dht11_controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/FPGA UART hello/test/src/femtorv32_quark.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/FPGA UART hello/test/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/FPGA UART hello/test/src/uart.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "E:/FPGA UART hello/test/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

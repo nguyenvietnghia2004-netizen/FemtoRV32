@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Lut="57" T_Register="303(0)" T_Alu="190(0)" T_Lut="964(57)" T_Bsram="6(0)">
+ <SubModule name="cpu" Register="134" Alu="158" Lut="620" Bsram="2" T_Register="134(134)" T_Alu="158(158)" T_Lut="620(620)" T_Bsram="2(2)"/>
+ <SubModule name="decoder" Lut="15" T_Lut="15(15)"/>
+ <SubModule name="ram_rom" Bsram="4" T_Bsram="4(4)"/>
+ <SubModule name="module_uart" Register="30" Lut="59" T_Register="30(30)" T_Lut="59(59)"/>
+ <SubModule name="module_dht" Register="139" Alu="32" Lut="213" T_Register="139(139)" T_Alu="32(32)" T_Lut="213(213)"/>
+</Module>
